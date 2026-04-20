@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!--SEO Meta Tags-->
+    <meta name="description" content="Simple calculator web app that performs sum,product,difference and 
+     division of two numbers. acessible and user-friendly.">
+    <meta name="keywords" content="calculator, web app, JavaScript calculator,math tool,accessible calculator">
+    <meta name="Sisipho Mkele" content="Do4SA">
+
+    <title>Accessible Calculator</title>
+
+    <!--link CSS-->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!--main content-->
+    <main id="main-content"  class="container" role="main">
+        <h1>Accessible Calculator</h1>
+        <br>
+        <br>
+        <!--label improves accessibility-->
+        <form action="">
+        <label for="num1">First Number:</label>
+        <input id="num1" type="number" placeholder="Enter first number">
+        <br>
+        <br>
+        <label for="num2">Second Number:</label>
+        <input id="num2" type="number" placeholder="Enter second number">
+        <br>
+        <br>
+        <!--Accessible button-->
+        <button onclick="calculate()">Calculate</button>
+        </form>
+    <!--live region for screen readers-->
+    <div id="output" class="output"></div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
